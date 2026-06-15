@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">仟克轮拨</string>
+    <string name="notification_channel_name">轮拨服务</string>
+    <string name="notification_channel_desc">双卡轮拨运行状态</string>
+    <string name="notification_title">双卡轮拨运行中</string>
+    <string name="notification_text">SIM%1$d · 已拨 %2$d/%3$d · %4$s</string>
+</resources>
